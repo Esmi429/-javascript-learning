@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div>
+        <p>strings operations</p>
+    </div>
+    <script>
+// Index and Length
+        let name ="Jane Doe"
+        console.log(name[2])
+        console.log(name.length)
+
+        let f_name ="Jane Doe"
+        let l_name ="Doe"
+        let full_name = f_name+ " "+ l_name
+        let full_name2 = f_name.concat(l_name)
+        console.log(full_name)
+        console.log(full_name2)
+
+        console.log(f_name.slice(1,3))
+
+        console.log(`my name is ${name}`)
+        console.log(name.toUpperCase())
+        console.log(name.toLowerCase())
+
+        let str ="Jack-Hughman"
+        console.log(str.split('-'))
+
+        let new_str = str.trim()
+        console.log(new_str)
+    </script>
+</body>
+</html>
